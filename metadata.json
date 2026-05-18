@@ -1,0 +1,8 @@
+{
+  "name": "LY CAFE",
+  "description": "تجربة مقهى فاخرة في مدينة الخمس، ليبيا. نجمع بين القهوة المختصة والحلويات الفاخرة مع تجربة وسائط متعددة فريدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
